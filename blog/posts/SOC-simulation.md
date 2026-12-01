@@ -17,13 +17,13 @@ ClickFix simulation overview
 
 The first operation is rated Easy and takes about 20 minutes. The story starts with a ticket from HR: an employee reports that her workstation, corp-wks-102, has been "acting strange" since yesterday afternoon. She also remembers visiting a research website that asked her to complete a CAPTCHA verification.
 
-![SOC simulation operation 1](../assets/img/soc-clickfix-2.png)
+![SOC simulation operation 1](../assets/img/soc-clickfix-1.png)
 
 ## Reading the logs
 
 The best part of the simulation was the SIEM log viewer. Instead of being told what happened, I had to follow it through the endpoint telemetry.
 
-![SIEM log viewer](../assets/img/soc-clickfix-1.png)
+![SIEM log viewer](../assets/img/soc-clickfix-2.png)
 
 ## What's next
 
