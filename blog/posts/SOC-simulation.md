@@ -23,8 +23,6 @@ The first operation is rated Easy and takes about 20 minutes. The story starts w
 
 The best part of the simulation was the SIEM log viewer. Instead of being told what happened, I had to follow it through the endpoint telemetry.
 
-SIEM log viewer showing the timeline
-
 ![SIEM log viewer](../assets/img/soc-clickfix-1.png)
 
 ## What's next
