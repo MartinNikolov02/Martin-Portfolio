@@ -19,5 +19,12 @@
     "date": "2026-10-10",
     "excerpt": "My neighbour had an adware problem. Here is how I removed it.",
     "image": "../assets/img/adware-cover.png"
+  },
+  {
+    "slug": "SOC-simulation",
+    "title": "SOC Practice before the real thing",
+    "date": "2026-12-01",
+    "excerpt": "I got accepted at Bulgarian National Bank, getting into it.",
+    "image": "../assets/img/socblog.png"
   }
 ]
